@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+*.jpg
+*.jpeg
+*.png
+*.dcm
+*.log
+best_vit_hard_negative.pth
